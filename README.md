@@ -1,14 +1,6 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:FFB3DE&height=100&section=header&fontSize=64&fontAlignY=38&descAlignY=60&descSize=18&animation=fadeIn" />
-<div align="center">
-<br/>
-
-# Al Zahra Ramadhani
-
-<sup>Junior Software Engineer &nbsp;·&nbsp; Web & Mobile Developer</sup>
 
 <br/>
-
-</div>
 
 <div align="center">
 
@@ -19,21 +11,15 @@
 <img height="120" src="https://raw.githubusercontent.com/alzahraramadhani/alzahraramadhani/main/wave.gif" alt="waving pixel Zahra" />
 
 </td>
-<td valign="middle">
+<td valign="middle" align="center">
 
-<pre>
-  .   .     . .      .  .   .  .      .    . .
-  |   |     | |       \  \ /  /       |    | |
-  |---| .-. | | .-.    \  \  /.-. .--.| .-.| |
-  |   |(.-' | |(   )    \/ \/(   )|   |(   | '
-  '   ' `--'`-`-`-'      ' '  `-' '   `-`-'`-o
-</pre>
+<img height="115" src="https://raw.githubusercontent.com/alzahraramadhani/alzahraramadhani/main/assets/name-banner.svg" alt="Al Zahra Ramadhani" />
 
 </td>
 </tr>
 </table>
 
-[![typing](https://readme-typing-svg.demolab.com?font=Space+Mono&size=15&pause=1200&color=FFB3DE&center=true&vCenter=true&width=460&height=30&lines=%E2%96%B8+system+online+%E2%80%94+welcome_;%E2%96%B8+%CB%96%E2%8A%B9%F0%96%A5%94+point%2C+click%2C+explore)](https://github.com/alzahraramadhani)
+[![typing](https://readme-typing-svg.demolab.com?font=Space+Mono&size=15&pause=1600&color=FFB3DE&center=true&vCenter=true&width=580&height=32&lines=%E2%96%B8+Junior+Software+Engineer+%C2%B7+Web+%26+Mobile+Developer)](https://github.com/alzahraramadhani)
 
 </div>
 
@@ -85,19 +71,12 @@ I'm **Al Zahra Ramadhani** — an Informatics Engineering student at **Universit
 
 <br/><br/>
 
-[![GitHub Stats](https://helio-github-stats.vercel.app/api?username=alzahraramadhani&custom_title=GitHub+Stats&theme=merko&title_color=c2dcff&text_color=ffade1&icon_color=5d6689&ring_color=5a6b81&border_color=ffb8e1&hide_border=false&locale=en&border_radius=4.5&card_width=300&hide_title=true&hide_rank=false&rank_icon=github&show_icons=true&include_all_commits=true&line_height=25&text_bold=true&disable_animations=false&number_format=short)](https://github.com/alzahraramadhani)
-[![Top Languages](https://helio-github-stats.vercel.app/api/top-langs?username=alzahraramadhani&layout=compact&stats_format=percentages&theme=dark&title_color=c2dcff&text_color=ffade1&border_color=ffb8e1&hide_border=false&border_radius=4.5&card_width=466&locale=en&hide_title=true&langs_count=7&size_weight=0.7&count_weight=0.5)](https://github.com/alzahraramadhani)
+<a href="https://github.com/alzahraramadhani"><img width="72%" src="https://helio-github-stats.vercel.app/api/top-langs?username=alzahraramadhani&layout=compact&stats_format=percentages&theme=dark&title_color=c2dcff&text_color=ffade1&border_color=ffb8e1&hide_border=false&border_radius=4.5&card_width=620&locale=en&hide_title=true&langs_count=7&size_weight=0.7&count_weight=0.5" alt="Top Languages" /></a>
 
 ---
 </div>
 
 <div align="center">
-
-#### 𐃯 highlights
-
-<sub>🌟 **Google Student Ambassador** · Campus & Dev Community (2026–Present) &nbsp;·&nbsp; 🎬 **Staff Muda Kominfo** · HMDTEI, Universitas Negeri Malang<br/>🎨 **Graphic Designer & Video Editor** · PT. Loga Dante Koa Sejahtera &nbsp;·&nbsp; 💼 **Digital Marketing & Video Editor Intern** · NBC Group</sub>
-
-#
 
 #### let's build something.
 
