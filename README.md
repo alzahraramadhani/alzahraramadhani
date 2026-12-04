@@ -69,8 +69,6 @@ I'm **Al Zahra Ramadhani** — an Informatics Engineering student at **Universit
 
 <img width="72%" src="https://raw.githubusercontent.com/alzahraramadhani/alzahraramadhani/main/assets/commit-stream.svg" alt="commit stream" />
 
-<br/><br/>
-
 <a href="https://github.com/alzahraramadhani"><img width="72%" src="https://helio-github-stats.vercel.app/api/top-langs?username=alzahraramadhani&layout=compact&stats_format=percentages&theme=dark&title_color=c2dcff&text_color=ffade1&border_color=ffb8e1&hide_border=false&border_radius=4.5&card_width=620&locale=en&hide_title=true&langs_count=7&size_weight=0.7&count_weight=0.5" alt="Top Languages" /></a>
 
 ---
